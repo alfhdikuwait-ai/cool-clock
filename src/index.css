@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --cc-bg: #f6f5f2;
+  --cc-surface: #ffffff;
+  --cc-surface-alt: #eeece7;
+  --cc-border: #dedbd3;
+  --cc-text: #181817;
+  --cc-text-muted: #5f5e59;
+  --cc-accent: #e05419;
+  --cc-accent-fg: #ffffff;
+  --cc-digit: #141413;
+  --cc-digit-glow: none;
+  --cc-flap-bg: #1e1e1c;
+  --cc-flap-text: #f7f5f0;
+  --cc-flap-line: rgba(255, 255, 255, 0.14);
+  --cc-danger: #c83232;
+  --cc-success: #1b8a4b;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--cc-bg);
+  color: var(--cc-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.digit-glow {
+  text-shadow: var(--cc-digit-glow);
+}
+
+@keyframes flapTick {
+  0% {
+    transform: perspective(600px) rotateX(-14deg);
+    opacity: 0.85;
+  }
+  100% {
+    transform: perspective(600px) rotateX(0deg);
+    opacity: 1;
+  }
+}
+
+.animate-flap-tick {
+  animation: flapTick 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].cc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--cc-border);
+  outline: none;
+}
+
+input[type="range"].cc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--cc-accent);
+  cursor: pointer;
+  border: 2px solid var(--cc-surface);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].cc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--cc-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

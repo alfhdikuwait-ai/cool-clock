@@ -1,0 +1,38 @@
+import { WorldCity } from '../types/clock';
+
+export const WORLD_CITY_CATALOG: WorldCity[] = [
+  { id: 'new-york', city: 'New York', country: 'United States', timezone: 'America/New_York' },
+  { id: 'los-angeles', city: 'Los Angeles', country: 'United States', timezone: 'America/Los_Angeles' },
+  { id: 'chicago', city: 'Chicago', country: 'United States', timezone: 'America/Chicago' },
+  { id: 'toronto', city: 'Toronto', country: 'Canada', timezone: 'America/Toronto' },
+  { id: 'mexico-city', city: 'Mexico City', country: 'Mexico', timezone: 'America/Mexico_City' },
+  { id: 'sao-paulo', city: 'São Paulo', country: 'Brazil', timezone: 'America/Sao_Paulo' },
+  { id: 'london', city: 'London', country: 'United Kingdom', timezone: 'Europe/London' },
+  { id: 'paris', city: 'Paris', country: 'France', timezone: 'Europe/Paris' },
+  { id: 'zurich', city: 'Zurich', country: 'Switzerland', timezone: 'Europe/Zurich' },
+  { id: 'berlin', city: 'Berlin', country: 'Germany', timezone: 'Europe/Berlin' },
+  { id: 'madrid', city: 'Madrid', country: 'Spain', timezone: 'Europe/Madrid' },
+  { id: 'rome', city: 'Rome', country: 'Italy', timezone: 'Europe/Rome' },
+  { id: 'stockholm', city: 'Stockholm', country: 'Sweden', timezone: 'Europe/Stockholm' },
+  { id: 'istanbul', city: 'Istanbul', country: 'Turkey', timezone: 'Europe/Istanbul' },
+  { id: 'cairo', city: 'Cairo', country: 'Egypt', timezone: 'Africa/Cairo' },
+  { id: 'johannesburg', city: 'Johannesburg', country: 'South Africa', timezone: 'Africa/Johannesburg' },
+  { id: 'kuwait', city: 'Kuwait City', country: 'Kuwait', timezone: 'Asia/Kuwait' },
+  { id: 'riyadh', city: 'Riyadh', country: 'Saudi Arabia', timezone: 'Asia/Riyadh' },
+  { id: 'dubai', city: 'Dubai', country: 'United Arab Emirates', timezone: 'Asia/Dubai' },
+  { id: 'mumbai', city: 'Mumbai', country: 'India', timezone: 'Asia/Kolkata' },
+  { id: 'bangkok', city: 'Bangkok', country: 'Thailand', timezone: 'Asia/Bangkok' },
+  { id: 'singapore', city: 'Singapore', country: 'Singapore', timezone: 'Asia/Singapore' },
+  { id: 'hong-kong', city: 'Hong Kong', country: 'China', timezone: 'Asia/Hong_Kong' },
+  { id: 'shanghai', city: 'Shanghai', country: 'China', timezone: 'Asia/Shanghai' },
+  { id: 'seoul', city: 'Seoul', country: 'South Korea', timezone: 'Asia/Seoul' },
+  { id: 'tokyo', city: 'Tokyo', country: 'Japan', timezone: 'Asia/Tokyo' },
+  { id: 'sydney', city: 'Sydney', country: 'Australia', timezone: 'Australia/Sydney' },
+  { id: 'melbourne', city: 'Melbourne', country: 'Australia', timezone: 'Australia/Melbourne' },
+  { id: 'auckland', city: 'Auckland', country: 'New Zealand', timezone: 'Pacific/Auckland' },
+  { id: 'honolulu', city: 'Honolulu', country: 'United States', timezone: 'Pacific/Honolulu' },
+  { id: 'anchorage', city: 'Anchorage', country: 'United States', timezone: 'America/Anchorage' },
+  { id: 'reykjavik', city: 'Reykjavik', country: 'Iceland', timezone: 'Atlantic/Reykjavik' },
+];
+
+export const DEFAULT_WORLD_CITY_IDS = ['london', 'new-york', 'dubai', 'tokyo', 'sydney'];

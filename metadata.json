@@ -1,0 +1,6 @@
+{
+  "name": "Cool Clock",
+  "description": "A precision online digital clock featuring alarms, multiple timers, Pomodoro focus mode, lap stopwatch, world clocks, and 12 curated visual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
